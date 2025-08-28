@@ -10,7 +10,7 @@ RUN npm install
 COPY . .
 
 # Expone el puerto de la app
-EXPOSE 3000
+EXPOSE 50001
 
 # Comando de arranque
 CMD ["node", "index.js"]
